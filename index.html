@@ -1,16 +1,16 @@
-<!DOCTYPE html>
-<!-- saved from url=(0112)file:///C:/Users/moa/Documents/Codex/2026-12-03/https-haru-growth-one-daeya-dec26/outputs/haru-growth-index.html -->
-<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f2a44">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="하루성장">
-<link rel="manifest" href="file:///C:/Users/moa/Documents/Codex/2026-12-03/https-haru-growth-one-daeya-dec26/outputs/manifest.json">
-<link rel="icon" type="image/png" href="file:///C:/Users/moa/Documents/Codex/2026-12-03/https-haru-growth-one-daeya-dec26/outputs/icons/icon-192.png">
-<link rel="apple-touch-icon" href="file:///C:/Users/moa/Documents/Codex/2026-12-03/https-haru-growth-one-daeya-dec26/outputs/icons/apple-touch-icon.png">
+<link rel="manifest" href="/haru-growth/manifest.json">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>하루성장 1%</title>
 <style>
 :root{
@@ -158,42 +158,23 @@ nav.tabs button.on .ic{filter:none;opacity:1}
   <div class="brand">하루성장 <b>1%</b></div>
   <div class="datebar">
     <button data-act="prev" aria-label="이전 날">‹</button>
-    <span class="dlabel" data-act="gotoday" id="dlabel">12월 3일 (목)<span class="today-badge">오늘</span></span>
-    <button data-act="next" id="nextbtn" aria-label="다음 날" disabled="">›</button>
+    <span class="dlabel" data-act="gotoday" id="dlabel"></span>
+    <button data-act="next" id="nextbtn" aria-label="다음 날">›</button>
   </div>
 </div></header>
 
-<main class="wrap" id="main">
-  <section class="hero"><div class="eyebrow">☀️ 하루성장 1% · 12월 3일 (목)</div>
-    <h2>좋은 아침이야!</h2><p>오늘도 나를 위한 10분으로 하루를 시작하자.</p></section>
-  <div class="card"><h3>아침 루틴 <span class="sub">0/2 완료</span></h3>
-    <label class="chk"><input type="checkbox" data-chk="med"><span class="box"></span><span class="txt"><span class="t1"><span class="time">06:40~06:45</span>명상 5분</span><div class="t2">편안하게 앉아 눈을 감고 천천히 호흡에 집중하기.</div></span></label>
-    <div class="tbtns" style="margin:-2px 0 8px 36px">
-      <button class="pill" data-act="timer" data-kind="med" data-sec="300">🧘 5분 명상 음악 시작</button>
-      <button class="pill" data-act="timer" data-kind="med" data-sec="60">1분만</button>
-    </div>
-    <label class="chk"><input type="checkbox" data-chk="str"><span class="box"></span><span class="txt"><span class="t1"><span class="time">06:45~06:50</span>스트레칭 5분</span><div class="t2">목, 어깨, 허리, 다리를 무리하지 않고 가볍게 풀어주기.</div></span></label>
-    <div class="tbtns" style="margin:-2px 0 0 36px">
-      <button class="pill" data-act="timer" data-kind="str" data-sec="300">🤸 5분 안내 시작</button>
-      <button class="pill" data-act="timer" data-kind="str" data-sec="30">30초만</button>
-    </div>
-  </div>
-  <div class="card quote"><h3>오늘의 명언 <span class="sub">105개 중 오늘의 한 문장</span></h3><div class="q">오늘의 10분이 내일의 자신감을 만든다.</div>
-    <p class="small muted" style="margin:8px 0 0">오늘의 작은 실천이 내일의 나를 만든다.</p></div>
-  <div class="card quote"><h3>오늘의 마음가짐</h3><div class="q">눈을 감고 세 번만 깊게 숨 쉬어 보자. 그것도 명상이야.</div>
-    <p class="small muted" style="margin:8px 0 0">오늘도 어제보다 조금씩 성장하는 하루를 만들어 보자.</p></div>
-  <button class="btn" data-tab="plan">다음: 오늘 계획 세우기 →</button></main>
+<main class="wrap" id="main"></main>
 
 <nav class="tabs"><div class="in">
-  <button data-tab="am" class="on"><span class="ic">☀️</span>아침</button>
+  <button data-tab="am"><span class="ic">☀️</span>아침</button>
   <button data-tab="plan"><span class="ic">📌</span>계획</button>
-  <button data-tab="pm" class=""><span class="ic">🌙</span>저녁 점검</button>
+  <button data-tab="pm"><span class="ic">🌙</span>저녁 점검</button>
   <button data-tab="stats"><span class="ic">📊</span>현황</button>
 </div></nav>
 
-<div class="timer" id="timer" hidden=""></div>
+<div class="timer" id="timer" hidden></div>
 <div class="toast" id="toast"></div>
-<input type="file" id="importFile" accept="application/json,.json" hidden="">
+<input type="file" id="importFile" accept="application/json,.json" hidden>
 
 <script>
 'use strict';
@@ -383,15 +364,15 @@ function viewAM(){
   <section class="hero"><div class="eyebrow">☀️ 하루성장 1% · ${fmtShort(cur)}</div>
     <h2>${greet}</h2><p>오늘도 나를 위한 10분으로 하루를 시작하자.</p></section>
   <div class="card"><h3>아침 루틴 <span class="sub">${n}/2 완료</span></h3>
-    ${chk('med', `<span class="time">${T.med}~${addMin(T.med,5)}</span>명상 5분`, '편안하게 앉아 눈을 감고 천천히 호흡에 집중하기.')}
+    ${chk('med', `<span class="time">${T.med}~${addMin(T.med,5)}</span>명상 5분`, '편안하게 앉거나 누워서, 작은 음들이 천천히 이어지는 음악에 호흡을 맡겨보기.')}
     <div class="tbtns" style="margin:-2px 0 8px 36px">
       <button class="pill" data-act="timer" data-kind="med" data-sec="300">🧘 5분 명상 음악 시작</button>
       <button class="pill" data-act="timer" data-kind="med" data-sec="60">1분만</button>
     </div>
-    ${chk('str', `<span class="time">${T.str}~${addMin(T.str,5)}</span>스트레칭 5분`, '목, 어깨, 허리, 다리를 무리하지 않고 가볍게 풀어주기.')}
+    ${chk('str', `<span class="time">${T.str}~${addMin(T.str,5)}</span>침대 스트레칭 5분`, '누워서 또는 앉아서 고관절·골반 앞쪽을 통증 없는 범위로 부드럽게 풀어주기.')}
     <div class="tbtns" style="margin:-2px 0 0 36px">
       <button class="pill" data-act="timer" data-kind="str" data-sec="300">🤸 5분 안내 시작</button>
-      <button class="pill" data-act="timer" data-kind="str" data-sec="30">30초만</button>
+      <button class="pill" data-act="timer" data-kind="str" data-sec="30">30초 호흡만</button>
     </div>
   </div>
   <div class="card quote"><h3>오늘의 명언 <span class="sub">${QUOTES.length}개 중 오늘의 한 문장</span></h3><div class="q">${esc(quoteOf(cur))}</div>
@@ -601,11 +582,18 @@ document.addEventListener('keydown', e => { if(e.key === 'Enter' && e.target.mat
 /* ---------- 타이머 ---------- */
 let T = null, wakeLock = null, actx = null, medSound = null;
 const STRETCH = [
-  '목을 천천히 좌우로 기울이기',
-  '어깨를 크게 뒤로 돌리기',
-  '가슴을 열고 팔을 뒤로 당기기',
-  '허리를 좌우로 천천히 비틀기',
-  '다리 뒤쪽과 종아리를 가볍게 늘려주기',
+  '누워서 배로 천천히 호흡하며 골반 힘 빼기',
+  '누워서 허리를 바닥 쪽으로 가볍게 눌렀다 풀기',
+  '누워서 오른쪽 무릎을 가슴 쪽으로 당기기',
+  '누워서 왼쪽 무릎을 가슴 쪽으로 당기기',
+  '누워서 양쪽 무릎을 가슴 쪽으로 편안하게 당기기',
+  '누워서 오른쪽 발목을 왼쪽 허벅지 위에 올리고 엉덩이 풀기',
+  '누워서 왼쪽 발목을 오른쪽 허벅지 위에 올리고 엉덩이 풀기',
+  '누워서 무릎을 세우고 양 무릎을 좌우로 천천히 넘기기',
+  '침대에 앉아 발바닥을 마주 대고 고관절 안쪽 풀기',
+  '침대 가장자리에 앉아 오른쪽 다리를 아래로 늘어뜨리고 골반 앞쪽 열기',
+  '침대 가장자리에 앉아 왼쪽 다리를 아래로 늘어뜨리고 골반 앞쪽 열기',
+  '앉아서 허리를 길게 세우고 좌우로 부드럽게 회전하기',
 ];
 const KIND = {
   med:   {label:'🧘 명상', key:'med'},
@@ -620,29 +608,33 @@ function startMeditationSound(durationSec){
     stopMeditationSound();
     actx = actx || new (window.AudioContext || window.webkitAudioContext)();
     const master = actx.createGain();
-    master.gain.value = .035;
-    master.connect(actx.destination);
     const now = actx.currentTime;
-    const tones = [174.61, 261.63, 349.23, 523.25];
-    const oscillators = tones.map((freq, i) => {
+    const filter = actx.createBiquadFilter();
+    filter.type = 'lowpass'; filter.frequency.value = 1800; filter.Q.value = .35;
+    master.gain.value = .65; filter.connect(master); master.connect(actx.destination);
+    const melody = [261.63, 293.66, 329.63, 392.00, 440.00, 392.00, 329.63, 293.66];
+    const step = 3.2, oscillators = [], gains = [];
+    const count = Math.ceil(durationSec / step);
+    for(let i = 0; i < count; i++){
+      const start = now + i * step;
+      const length = Math.min(2.7, now + durationSec - start - .05);
+      if(length <= .1) continue;
       const osc = actx.createOscillator(), gain = actx.createGain();
-      osc.type = i === 3 ? 'sine' : 'triangle';
-      osc.frequency.value = freq;
-      gain.gain.value = i === 3 ? .08 : .18;
-      osc.connect(gain); gain.connect(master); osc.start(now); osc.stop(now + durationSec);
-      return osc;
-    });
-    const lfo = actx.createOscillator(), lfoGain = actx.createGain();
-    lfo.frequency.value = .035; lfoGain.gain.value = .012;
-    lfo.connect(lfoGain); lfoGain.connect(master.gain); lfo.start(now); lfo.stop(now + durationSec);
-    medSound = {master, oscillators, lfo, lfoGain};
+      osc.type = i % 4 === 0 ? 'sine' : 'triangle';
+      osc.frequency.value = melody[i % melody.length];
+      gain.gain.setValueAtTime(.0001, start);
+      gain.gain.exponentialRampToValueAtTime(.045, start + .55);
+      gain.gain.exponentialRampToValueAtTime(.0001, start + length);
+      osc.connect(gain); gain.connect(filter); osc.start(start); osc.stop(start + length + .05);
+      oscillators.push(osc); gains.push(gain);
+    }
+    medSound = {master, filter, oscillators, gains};
   }catch(e){ medSound = null; }
 }
 function stopMeditationSound(){
   if(!medSound) return;
   try{
     medSound.oscillators.forEach(o => o.stop());
-    medSound.lfo.stop();
     medSound.master.disconnect();
   }catch(e){}
   medSound = null;
@@ -680,8 +672,14 @@ function tick(){
     $('#circle').style.transform = `scale(${sc})`;
     $('#cue').textContent = ph < 4 ? '들이쉬고' : '내쉬고';
   } else if(T.kind === 'str'){
+    if(T.total < 180000){
+      $('#tguide').textContent = '누워서 또는 앉아서 30초 동안 천천히 복식 호흡하기';
+      if(T.stretchIndex === -1){ T.stretchIndex = 0; speakStretch('편한 자세로 앉거나 누워서, 30초 동안 천천히 복식 호흡하세요.'); }
+      if(rem <= 0){ finishTimer(true); return; }
+      T.h = setTimeout(tick, 100); return;
+    }
     const idx = Math.min(STRETCH.length - 1, Math.floor(el / (T.total/STRETCH.length)));
-    $('#tguide').textContent = `${idx + 1}/${STRETCH.length} · ${STRETCH[idx]}`;
+    $('#tguide').textContent = `${idx + 1}/${STRETCH.length} · ${STRETCH[idx]} · 25초`;
     if(idx !== T.stretchIndex){
       T.stretchIndex = idx;
       speakStretch(STRETCH[idx]);
@@ -771,7 +769,7 @@ $('#importFile').addEventListener('change', e => {
 
 /* ---------- 앱 설치 / 오프라인 ---------- */
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if(tab === 'stats') render(); });
-if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator) navigator.serviceWorker.register('/haru-growth/sw.js', {scope:'/haru-growth/'}).catch(()=>{});
 try{ navigator.storage && navigator.storage.persist && navigator.storage.persist(); }catch(e){}
 
 /* 자정이 지나 앱을 다시 열면 오늘 날짜로 */
@@ -783,6 +781,5 @@ document.addEventListener('visibilitychange', () => {
 
 render();
 </script>
-
-
-</body></html>
+</body>
+</html>
